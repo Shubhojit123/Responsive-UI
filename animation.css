@@ -1,0 +1,104 @@
+#typing-text::after {
+    content: "|";
+    animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+
+    from,
+    to {
+        opacity: 0;
+    }
+
+    50% {
+        opacity: 1;
+    }
+}
+
+@keyframes heroRight {
+    0% {
+        /* margin-left: -55px; */
+        scale: 1;
+    }
+
+    50% {
+        scale: 1.1;
+    }
+
+    75% {
+        scale: 1.2;
+    }
+
+    100% {
+        scale: 1;
+    }
+}
+
+
+@keyframes super2Img {
+    0% {
+        scale: 0.9;
+    }
+
+    25% {
+        scale: 0.8;
+    }
+
+    50% {
+        scale: 0.7;
+    }
+
+    75% {
+        scale: 0.8;
+    }
+
+    100% {
+        scale: 0.9;
+    }
+}
+
+
+@keyframes fireLogo {
+    0% {
+        scale: 0.9;
+    }
+
+    25% {
+        scale: 0.8;
+    }
+
+    50% {
+        scale: 0.7;
+    }
+
+    75% {
+        scale: 0.8;
+    }
+
+    100% {
+        scale: 0.9;
+    }
+}
+
+
+@keyframes super3Img {
+    0% {
+        scale: 0.8;
+    }
+
+    25% {
+        scale: 0.7;
+    }
+
+    50% {
+        scale: 0.6;
+    }
+
+    75% {
+        scale: 0.7;
+    }
+
+    100% {
+        scale: 0.8;
+    }
+}
